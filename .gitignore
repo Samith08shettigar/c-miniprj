@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+TestResults/
+
+# Rider / ReSharper
+.idea/
+_ReSharper*/
